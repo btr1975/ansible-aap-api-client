@@ -6,14 +6,14 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ansible_aap_api_client package &mdash; ansible-aap-api-client v1.0.2 1.0.2 documentation</title>
+  <title>ansible_aap_api_client package &mdash; ansible-aap-api-client v1.0.3 1.0.3 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/my_theme.css?v=f7a27adb" />
 
   
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=1ed6394b"></script>
+      <script src="../../_static/documentation_options.js?v=baaebd52"></script>
       <script src="../../_static/doctools.js?v=9bcbadda"></script>
       <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../_static/js/theme.js"></script>
@@ -32,7 +32,7 @@
           
           
           <a href="../../index.html" class="icon icon-home">
-            ansible-aap-api-client v1.0.2
+            ansible-aap-api-client v1.0.3
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
@@ -109,7 +109,7 @@
 
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="../../index.html">ansible-aap-api-client v1.0.2</a>
+          <a href="../../index.html">ansible-aap-api-client v1.0.3</a>
       </nav>
 
       <div class="wy-nav-content">
@@ -406,6 +406,17 @@
 </dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="ansible_aap_api_client.aap_client.AAPClient.get_all_projects">
+<span class="sig-name descname"><span class="pre">get_all_projects</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/aap_client.html#AAPClient.get_all_projects"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.aap_client.AAPClient.get_all_projects" title="Link to this definition"></a></dt>
+<dd><p>Get all projects</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The created organization</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="ansible_aap_api_client.aap_client.AAPClient.get_group">
 <span class="sig-name descname"><span class="pre">get_group</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/aap_client.html#AAPClient.get_group"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.aap_client.AAPClient.get_group" title="Link to this definition"></a></dt>
 <dd><p>Get all instances of a group by name</p>
@@ -668,6 +679,43 @@
 </dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="ansible_aap_api_client.aap_client.AAPClient.get_project">
+<span class="sig-name descname"><span class="pre">get_project</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/aap_client.html#AAPClient.get_project"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.aap_client.AAPClient.get_project" title="Link to this definition"></a></dt>
+<dd><p>Get a project by name</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> – The name of the project</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Response</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>TypeError</strong> – If name is not of type str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ansible_aap_api_client.aap_client.AAPClient.get_project_id">
+<span class="sig-name descname"><span class="pre">get_project_id</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/aap_client.html#AAPClient.get_project_id"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.aap_client.AAPClient.get_project_id" title="Link to this definition"></a></dt>
+<dd><p>Get the id of a project if one exists</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> – The name of the project</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The id of the project</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>ValueError</strong> – If zero or more than one instance is found</p></li>
+<li><p><strong>TypeError</strong> – If name is not of type str</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="ansible_aap_api_client.aap_client.AAPClient.launch_job_template">
 <span class="sig-name descname"><span class="pre">launch_job_template</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">job_template_id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/aap_client.html#AAPClient.launch_job_template"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.aap_client.AAPClient.launch_job_template" title="Link to this definition"></a></dt>
 <dd><p>Launch a job template</p>
@@ -683,6 +731,26 @@
 </dd>
 <dt class="field-odd">Raises<span class="colon">:</span></dt>
 <dd class="field-odd"><p><strong>TypeError</strong> – If job_template_id is not of type int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ansible_aap_api_client.aap_client.AAPClient.sync_project">
+<span class="sig-name descname"><span class="pre">sync_project</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/aap_client.html#AAPClient.sync_project"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.aap_client.AAPClient.sync_project" title="Link to this definition"></a></dt>
+<dd><p>Sync a project by name</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> – The name of the project</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Response</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>TypeError</strong> – If name is not of type str</p></li>
+<li><p><strong>ValueError</strong> – If zero instances is found</p></li>
+</ul>
 </dd>
 </dl>
 </dd></dl>
@@ -908,7 +976,7 @@
 
 <dl class="py method">
 <dt class="sig sig-object py" id="ansible_aap_api_client.async_aap_client.AsyncAAPClient.create_organization">
-<em class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">create_organization</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">organization</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#ansible_aap_api_client.schemas.OrganizationRequestSchema" title="ansible_aap_api_client.schemas.OrganizationRequestSchema"><span class="pre">OrganizationRequestSchema</span></a></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/ansible_aap_api_client/async_aap_client.html#AsyncAAPClient.create_organization"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.async_aap_client.AsyncAAPClient.create_organization" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">create_organization</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">organization</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#ansible_aap_api_client.schemas.OrganizationRequestSchema" title="ansible_aap_api_client.schemas.OrganizationRequestSchema"><span class="pre">OrganizationRequestSchema</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/async_aap_client.html#AsyncAAPClient.create_organization"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.async_aap_client.AsyncAAPClient.create_organization" title="Link to this definition"></a></dt>
 <dd><p>Create an organization</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1053,6 +1121,17 @@
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p>Response</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ansible_aap_api_client.async_aap_client.AsyncAAPClient.get_all_projects">
+<em class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">get_all_projects</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/async_aap_client.html#AsyncAAPClient.get_all_projects"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.async_aap_client.AsyncAAPClient.get_all_projects" title="Link to this definition"></a></dt>
+<dd><p>Get all projects</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The created organization</p>
 </dd>
 </dl>
 </dd></dl>
@@ -1262,7 +1341,7 @@
 <dl class="py method">
 <dt class="sig sig-object py" id="ansible_aap_api_client.async_aap_client.AsyncAAPClient.get_organization">
 <em class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">get_organization</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/async_aap_client.html#AsyncAAPClient.get_organization"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.async_aap_client.AsyncAAPClient.get_organization" title="Link to this definition"></a></dt>
-<dd><p>Get all instances of an organization by name</p>
+<dd><p>Get an organization by name</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><p><strong>name</strong> – The name of the organization</p>
@@ -1320,6 +1399,43 @@
 </dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="ansible_aap_api_client.async_aap_client.AsyncAAPClient.get_project">
+<em class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">get_project</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/async_aap_client.html#AsyncAAPClient.get_project"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.async_aap_client.AsyncAAPClient.get_project" title="Link to this definition"></a></dt>
+<dd><p>Get a project by name</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> – The name of the project</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Response</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>TypeError</strong> – If name is not of type str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ansible_aap_api_client.async_aap_client.AsyncAAPClient.get_project_id">
+<em class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">get_project_id</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/async_aap_client.html#AsyncAAPClient.get_project_id"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.async_aap_client.AsyncAAPClient.get_project_id" title="Link to this definition"></a></dt>
+<dd><p>Get the id of a project if one exists</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> – The name of the project</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The id of the project</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>ValueError</strong> – If zero or more than one instance is found</p></li>
+<li><p><strong>TypeError</strong> – If name is not of type str</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="ansible_aap_api_client.async_aap_client.AsyncAAPClient.launch_job_template">
 <em class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">launch_job_template</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">job_template_id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/async_aap_client.html#AsyncAAPClient.launch_job_template"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.async_aap_client.AsyncAAPClient.launch_job_template" title="Link to this definition"></a></dt>
 <dd><p>Launch a job template</p>
@@ -1335,6 +1451,26 @@
 </dd>
 <dt class="field-odd">Raises<span class="colon">:</span></dt>
 <dd class="field-odd"><p><strong>TypeError</strong> – If job_template_id is not of type int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ansible_aap_api_client.async_aap_client.AsyncAAPClient.sync_project">
+<em class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">sync_project</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span></span></span><a class="reference internal" href="../../_modules/ansible_aap_api_client/async_aap_client.html#AsyncAAPClient.sync_project"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ansible_aap_api_client.async_aap_client.AsyncAAPClient.sync_project" title="Link to this definition"></a></dt>
+<dd><p>Sync a project by name</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> – The name of the project</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Response</p>
+</dd>
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>TypeError</strong> – If name is not of type str</p></li>
+<li><p><strong>ValueError</strong> – If zero instances is found</p></li>
+</ul>
 </dd>
 </dl>
 </dd></dl>
