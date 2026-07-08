@@ -533,7 +533,7 @@ class AsyncAAPClient(_CommonClientNeeds):
         return response.json()
 
     async def get_organization(self, name: str) -> dict:
-        """Get all instances of an organization by name
+        """Get an organization by name
 
         :param name: The name of the organization
 
@@ -641,7 +641,7 @@ class AsyncAAPClient(_CommonClientNeeds):
 
         return response.json()
 
-    async def create_organization(self, organization: OrganizationRequestSchema):
+    async def create_organization(self, organization: OrganizationRequestSchema) -> dict:
         """Create an organization
 
         :param organization: The organization object
@@ -658,5 +658,79 @@ class AsyncAAPClient(_CommonClientNeeds):
         url = self.url_join(self._base_url, self.ORGANIZATIONS_URI)
 
         response = await self._session.post(url=url, json=organization.dict())
+
+        return response.json()
+
+    async def get_all_projects(self) -> dict:
+        """Get all projects
+
+        :returns: The created organization
+        """
+        url = self.url_join(self._base_url, self.PROJECTS_URI)
+
+        response = await self._session.get(url=url)
+
+        return response.json()
+
+    async def get_project(self, name: str) -> dict:
+        """Get a project by name
+
+        :param name: The name of the project
+
+        :returns: Response
+
+        :raises TypeError: If name is not of type str
+        """
+        self.is_string(value=name)
+
+        url = self.url_join(self._base_url, self.PROJECTS_URI)
+
+        response = await self._session.get(url=url, params={"name": name})
+
+        return response.json()
+
+    async def get_project_id(self, name: str) -> int:
+        """Get the id of a project if one exists
+
+        :param name: The name of the project
+
+        :returns: The id of the project
+
+        :raises ValueError: If zero or more than one instance is found
+        :raises TypeError: If name is not of type str
+        """
+        self.is_string(value=name)
+
+        response = await self.get_project(name=name)
+
+        results = response["results"]
+
+        if len(results) != 1:
+            raise ValueError(f"found {len(results)} project with name {name}")
+
+        return results[0]["id"]
+
+    async def sync_project(self, name: str) -> dict:
+        """Sync a project by name
+
+        :param name: The name of the project
+
+        :returns: Response
+
+        :raises TypeError: If name is not of type str
+        :raises ValueError: If zero instances is found
+        """
+        self.is_string(value=name)
+
+        response = await self.get_project(name=name)
+
+        if response["count"] == 0:
+            raise ValueError(f"found {response['count']} projects with name {name}")
+
+        uri = response["results"][0]["related"]["update"]
+
+        url = self.url_join(self._base_url, uri)
+
+        response = await self._session.post(url=url)
 
         return response.json()

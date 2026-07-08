@@ -14,6 +14,7 @@ class _CommonClientNeeds:
     JOB_TEMPLATES_URI = "job_templates"
     JOBS_URI = "jobs"
     ORGANIZATIONS_URI = "organizations"
+    PROJECTS_URI = "projects"
 
     @staticmethod
     def url_join(base_url: str, *args) -> str:
