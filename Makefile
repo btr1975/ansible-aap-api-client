@@ -1,6 +1,6 @@
 # Makefile for project needs
 # Author: Ben Trachtenberg
-# Version: 2.0.0
+# Version: 2.0.1
 #
 
 .PHONY: info build build-container coverage format pylint pytest start-container stop-container remove-container \
@@ -43,7 +43,7 @@ gh-pages:
 	@uv run sphinx-build ./docs ./docs/gh-pages
 
 check-security:
-	@uv run bandit -c pyproject.toml -r .
+	@uv run bandit -c pyproject.toml -r ansible_aap_api_client\
 
 pip-export:
 	@uv export --no-dev --no-emit-project --no-editable > requirements.txt
