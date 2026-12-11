@@ -1,7 +1,7 @@
 @ECHO OFF
 REM Makefile for project needs
 REM Author: Ben Trachtenberg
-REM Version: 2.0.0
+REM Version: 2.0.1
 REM
 
 IF "%1" == "all" (
@@ -9,7 +9,7 @@ IF "%1" == "all" (
     uv run black tests/
     uv run pylint ansible_aap_api_client\
     uv run pytest --cov --cov-report=html -vvv
-    uv run bandit -c pyproject.toml -r .
+    uv run bandit -c pyproject.toml -r ansible_aap_api_client\
     uv export --no-dev --no-emit-project --no-editable > requirements.txt
     uv export --no-emit-project --no-editable > requirements-dev.txt
     GOTO END
@@ -42,7 +42,7 @@ IF "%1" == "format" (
 )
 
 IF "%1" == "check-security" (
-    uv run bandit -c pyproject.toml -r .
+    uv run bandit -c pyproject.toml -r ansible_aap_api_client\
     GOTO END
 )
 
